@@ -13,10 +13,10 @@
 > **O Windows mostrou "O Windows protegeu o computador"?** O jogo ainda não tem assinatura digital paga, por isso o aviso. Para abrir, clique em **Mais informações** e depois em **Executar assim mesmo**. Baixe sempre por esta página.
 
 ## O jogo
-- **50 magias**: 19 runas para desenhar com o mouse e 31 combinações para descobrir juntando duas delas.
+- **69 magias**: 23 runas para desenhar com o mouse e 46 combinações para descobrir juntando duas delas.
 - **O mundo reage**: fogo queima vinhas, gelo congela rios, raio acende cristais, vento gira válvulas, veneno corrói grades.
-- **Puzzles**: espelhos de luz, blocos e placas, piras em ordem e obeliscos que pedem duas magias.
-- **Campanha com 7 regiões**: Catacumbas, Biblioteca, Floresta, Necrópole, Forja, Observatório e Abismo.
+- **Puzzles**: espelhos de luz, sinos, discos, alavancas gêmeas, passarelas que somem, arcos rúnicos e obeliscos que pedem duas magias.
+- **Campanha com 27 regiões**: de catacumbas e templos submersos a ilhas no céu e uma torre de relógios.
 - **Expedição**: 5 andares diferentes a cada partida e o arquimago Vaelor no fundo.
 - **Acessibilidade**: cores para daltonismo, ajuda na mira, textos maiores, menos clarões e tremor, teclas à sua escolha.
 
@@ -25,14 +25,17 @@
 | ![Necrópole](imagens/necropole.jpg) | ![Observatório](imagens/observatorio.jpg) |
 | ![Forja](imagens/forja.jpg) | ![Abismo](imagens/abismo.jpg) |
 | ![Biblioteca](imagens/biblioteca.jpg) | ![Floresta](imagens/floresta.jpg) |
+| ![Ilhas Celestes](imagens/ilhas.jpg) | ![Templo Submerso](imagens/templo.jpg) |
+| ![Torre dos Relógios](imagens/relogios.jpg) | ![Fundição do Titã](imagens/tita.jpg) |
+| ![Jardim dos Espelhos](imagens/jardim.jpg) | ![Palácio do Inverno](imagens/palacio.jpg) |
 | ![Catacumbas](imagens/catacumbas.jpg) | ![Guia de combinações](imagens/combinacoes.jpg) |
 
-## Novidades da versão 7.0
-- As 7 fases têm mais que o dobro da área, com alas, inimigos e puzzles novos.
-- 17 magias novas, 15 delas combinações, e um guia que mostra quais runas combinam.
-- Textos aparecem embaixo, fora da mira, e o jogo espera você ler.
-- O portal só abre com tudo o que a próxima fase exige.
-- Vida e mana no canto superior esquerdo, com visual novo.
+## Novidades da versão 8.0
+- 20 fases novas: a campanha agora tem 27 regiões.
+- 19 magias novas, 15 delas combinações, e 4 runas inéditas.
+- 10 inimigos e 5 chefes novos, cada um com seu jeito de lutar.
+- Puzzles novos: sinos, discos, alavancas gêmeas, passarelas que somem, arcos rúnicos e mais.
+- Runas espalhadas pela campanha e Faísca Arcana mais equilibrada.
 
 Veja o [histórico completo](CHANGELOG.md).
 
