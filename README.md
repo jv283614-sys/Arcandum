@@ -13,8 +13,9 @@
 > **O Windows mostrou "O Windows protegeu o computador"?** O jogo ainda não tem assinatura digital paga, por isso o aviso. Para abrir, clique em **Mais informações** e depois em **Executar assim mesmo**. Baixe sempre por esta página.
 
 ## O jogo
-- **33 magias**: 17 runas para desenhar com o mouse e 16 híbridas para descobrir combinando duas delas.
-- **O mundo reage**: fogo queima vinhas, gelo congela rios, raio acende cristais, vento gira válvulas.
+- **50 magias**: 19 runas para desenhar com o mouse e 31 combinações para descobrir juntando duas delas.
+- **O mundo reage**: fogo queima vinhas, gelo congela rios, raio acende cristais, vento gira válvulas, veneno corrói grades.
+- **Puzzles**: espelhos de luz, blocos e placas, piras em ordem e obeliscos que pedem duas magias.
 - **Campanha com 7 regiões**: Catacumbas, Biblioteca, Floresta, Necrópole, Forja, Observatório e Abismo.
 - **Expedição**: 5 andares diferentes a cada partida e o arquimago Vaelor no fundo.
 - **Acessibilidade**: cores para daltonismo, ajuda na mira, textos maiores, menos clarões e tremor, teclas à sua escolha.
@@ -23,7 +24,17 @@
 |---|---|
 | ![Necrópole](imagens/necropole.jpg) | ![Observatório](imagens/observatorio.jpg) |
 | ![Forja](imagens/forja.jpg) | ![Abismo](imagens/abismo.jpg) |
-| ![Biblioteca](imagens/biblioteca.jpg) | ![Magia de gelo](imagens/gelo.jpg) |
+| ![Biblioteca](imagens/biblioteca.jpg) | ![Floresta](imagens/floresta.jpg) |
+| ![Catacumbas](imagens/catacumbas.jpg) | ![Guia de combinações](imagens/combinacoes.jpg) |
+
+## Novidades da versão 7.0
+- As 7 fases têm mais que o dobro da área, com alas, inimigos e puzzles novos.
+- 17 magias novas, 15 delas combinações, e um guia que mostra quais runas combinam.
+- Textos aparecem embaixo, fora da mira, e o jogo espera você ler.
+- O portal só abre com tudo o que a próxima fase exige.
+- Vida e mana no canto superior esquerdo, com visual novo.
+
+Veja o [histórico completo](CHANGELOG.md).
 
 ## Controles
 | Ação | Tecla |
@@ -31,6 +42,7 @@
 | Mover, correr, pular | WASD, Shift, Espaço |
 | Conjurar a magia aberta | Mouse esquerdo |
 | Desenhar runa | Segurar mouse direito, traçar, soltar |
+| Lançar uma combinação já registrada | Desenhar as duas runas em seguida |
 | Trocar de magia | Roda do mouse ou 1 a 9 |
 | Grimório, diário, mapa, objetivo | Tab, J, M, H |
 | Interagir | E |
