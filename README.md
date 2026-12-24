@@ -12,6 +12,16 @@
 
 > **O Windows mostrou "O Windows protegeu o computador"?** O jogo ainda não tem assinatura digital paga, por isso o aviso. Para abrir, clique em **Mais informações** e depois em **Executar assim mesmo**. Baixe sempre por esta página.
 
+## Jogar com amigos
+1. Todos baixam a **mesma versão** e extraem o ZIP inteiro. O arquivo `.dll` precisa ficar junto do jogo.
+2. Quem hospeda abre **Jogar Online**, cria a sala e manda o código.
+3. Os amigos escolhem **Entrar na sala** e colam o código.
+4. Todos marcam **Estou pronto** e o anfitrião começa.
+
+Se o Firewall do Windows perguntar, permita o acesso. A partida fica guardada no computador do anfitrião e pode continuar outro dia.
+
+> **O online é novo.** Se a sala não ligar, conte na aba [Issues](https://github.com/jv283614-sys/Arcandum/issues) qual mensagem apareceu. Os jogos se ligam direto um ao outro, então mande o código só para quem você conhece.
+
 ## O jogo
 - **69 magias**: 23 runas para desenhar com o mouse e 46 combinações para descobrir juntando duas delas.
 - **O mundo reage**: fogo queima vinhas, gelo congela rios, raio acende cristais, vento gira válvulas, veneno corrói grades.
@@ -30,12 +40,16 @@
 | ![Jardim dos Espelhos](imagens/jardim.jpg) | ![Palácio do Inverno](imagens/palacio.jpg) |
 | ![Catacumbas](imagens/catacumbas.jpg) | ![Guia de combinações](imagens/combinacoes.jpg) |
 
-## Novidades da versão 8.0
-- 20 fases novas: a campanha agora tem 27 regiões.
-- 19 magias novas, 15 delas combinações, e 4 runas inéditas.
-- 10 inimigos e 5 chefes novos, cada um com seu jeito de lutar.
-- Puzzles novos: sinos, discos, alavancas gêmeas, passarelas que somem, arcos rúnicos e mais.
-- Runas espalhadas pela campanha e Faísca Arcana mais equilibrada.
+## Novidades da versão 9.0
+- **Jogue com até 3 amigos pela internet**, cada um na sua casa, com um código de sala.
+- **Crie sua maga**: coelha ou gata, nome, cor do manto e arma inicial.
+- Varinhas, cajados e orbes na mão, cada um com seu jeito de atacar.
+- Estátuas da Guardiã para gravar o progresso.
+
+| | |
+|---|---|
+| ![Grupo de magas](imagens/grupo.jpg) | ![Criação da maga](imagens/criacao.jpg) |
+| ![Sala de espera](imagens/sala.jpg) | ![Estátua da Guardiã](imagens/estatua.jpg) |
 
 Veja o [histórico completo](CHANGELOG.md).
 

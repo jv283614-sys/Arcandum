@@ -1,5 +1,25 @@
 # Histórico de versões
 
+## 9.0
+
+### Jogar com amigos
+- Partidas online para até 4 pessoas, cada uma na sua casa. Quem hospeda cria a sala e manda um código de 6 letras e números.
+- O jogo confere a versão antes de entrar e explica quando não combina.
+- Inimigos, magias, puzzles, itens, chefes e portais são os mesmos para todos.
+- Quem cai pode ser levantado por um amigo. Sem ajuda, volta à última estátua.
+- A sala fica guardada no computador do anfitrião, em até 3 lugares, e pode continuar outro dia. Quem volta com o mesmo nome recupera suas magias.
+- Se a conexão cair, dá para voltar à partida em andamento.
+
+### Sua maga
+- Criação de personagem: nome, Maga Coelha ou Maga Gata, cor do manto e arma inicial.
+- Varinhas, cajados e orbes aparecem na mão, cada tipo com seu jeito de atacar.
+
+### Estátuas da Guardiã
+- Os pontos de gravação agora são estátuas que despertam quando você as toca.
+
+### Correções
+- O jogo podia fechar sozinho ao voltar para o menu com magias ainda no ar.
+
 ## 8.0
 
 ### Fases
