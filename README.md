@@ -20,13 +20,14 @@
 
 Se o Firewall do Windows perguntar, permita o acesso. A partida fica guardada no computador do anfitrião e pode continuar outro dia.
 
-> **O online é novo.** Se a sala não ligar, conte na aba [Issues](https://github.com/jv283614-sys/Arcandum/issues) qual mensagem apareceu. Os jogos se ligam direto um ao outro, então mande o código só para quem você conhece.
+> Se a sala não ligar, conte na aba [Issues](https://github.com/jv283614-sys/Arcandum/issues) qual mensagem apareceu. Os jogos se ligam direto um ao outro, então mande o código só para quem você conhece.
 
 ## O jogo
-- **69 magias**: 23 runas para desenhar com o mouse e 46 combinações para descobrir juntando duas delas.
+- **86 magias**: 26 runas para desenhar com o mouse e 60 combinações para descobrir juntando duas delas.
 - **O mundo reage**: fogo queima vinhas, gelo congela rios, raio acende cristais, vento gira válvulas, veneno corrói grades.
 - **Puzzles**: espelhos de luz, sinos, discos, alavancas gêmeas, passarelas que somem, arcos rúnicos e obeliscos que pedem duas magias.
-- **Campanha com 27 regiões**: de catacumbas e templos submersos a ilhas no céu e uma torre de relógios.
+- **Campanha com 32 regiões**: de catacumbas e templos submersos a ilhas no céu, uma torre de relógios e a primeira página do grimório.
+- **Provações, estrelas escondidas e conquistas** para quem quer mais desafio.
 - **Expedição**: 5 andares diferentes a cada partida e o arquimago Vaelor no fundo.
 - **Acessibilidade**: cores para daltonismo, ajuda na mira, textos maiores, menos clarões e tremor, teclas à sua escolha.
 
@@ -40,7 +41,19 @@ Se o Firewall do Windows perguntar, permita o acesso. A partida fica guardada no
 | ![Jardim dos Espelhos](imagens/jardim.jpg) | ![Palácio do Inverno](imagens/palacio.jpg) |
 | ![Catacumbas](imagens/catacumbas.jpg) | ![Guia de combinações](imagens/combinacoes.jpg) |
 
-## Novidades da versão 9.0
+## Novidades da versão 10.0
+- **Fusão**: a sua magia e a de um amigo, no mesmo alvo, viram uma terceira.
+- **Puzzles para várias mãos**: lajes, cristais, coro e grades que um segura para o outro passar. Todos têm saída para quem joga sozinho.
+- **5 regiões depois de Vaelor** e uma ala nova em cada uma das outras 27.
+- **7 inimigos e 3 chefes novos**, 3 runas e 14 combinações.
+- **Provações** com medalha, **32 estrelas** escondidas e **19 conquistas**.
+
+| | |
+|---|---|
+| ![Ponte dos Dois Tronos](imagens/tronos.jpg) | ![Coliseu das Provas](imagens/coliseu.jpg) |
+| ![Raiz do Mundo](imagens/raiz.jpg) | ![A Primeira Página](imagens/pagina.jpg) |
+
+## Da versão 9.0
 - **Jogue com até 3 amigos pela internet**, cada um na sua casa, com um código de sala.
 - **Crie sua maga**: coelha ou gata, nome, cor do manto e arma inicial.
 - Varinhas, cajados e orbes na mão, cada um com seu jeito de atacar.

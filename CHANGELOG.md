@@ -1,5 +1,40 @@
 # Histórico de versões
 
+## 10.0
+
+### Feito para jogar junto (e sozinho também)
+- **Fusão**: duas magias que combinam, uma logo depois da outra no mesmo alvo, explodem numa terceira. Com magias de pessoas diferentes o golpe é mais forte e o tempo para acertar é maior.
+- **Lajes do pacto**: todas precisam de alguém em cima ao mesmo tempo. Se faltar gente, cada laje guarda o peso por alguns segundos.
+- **Grade segurada**: um pisa, o outro atravessa e trava a passagem por dentro.
+- **Cristais do pacto**: precisam brilhar juntos, cada um com a sua magia.
+- **Coro de cristal**: cante na ordem. Em grupo, ninguém canta duas vezes seguidas.
+
+### Fases
+- 5 regiões novas depois de Vaelor: Ponte dos Dois Tronos, Coliseu das Provas, Raiz do Mundo, Engenho do Tempo e A Primeira Página. A campanha passa de 27 para 32.
+- Uma ala nova em cada uma das 27 regiões antigas, atrás de um arco perto da entrada: salão com puzzle, arena, cofre e sala escondida.
+- 15 páginas novas de diário e um novo final.
+
+### Magias
+- De 69 para 86 magias, com 3 runas novas: Gêmeo, Elo e Ímpeto.
+- As combinações foram de 46 para 60. Várias ajudam o grupo inteiro, como o Domo, que protege quem estiver dentro.
+
+### Inimigos
+- 7 inimigos novos: Carcereiro, Gêmeos do Espelho, Guardião Bifronte, Sanguessuga Arcana, Bombardeiro de Runas, Espreitador e Verme-Broca.
+- 3 chefes: Hidra dos Três Selos, O Senhor das Horas e O Primeiro Autor.
+
+### Desafios e recompensas
+- Provações: toque o gongo e vença as ondas antes do tempo acabar. Medalhas de bronze, prata e ouro.
+- 32 estrelas de cristal escondidas, uma por região, com bônus permanentes na partida.
+- 19 conquistas, na página do Diário.
+
+### Melhorias
+- As fases carregam em cerca de metade do tempo, porque o jogo passou a usar todos os núcleos do processador.
+- Partidas salvas da 9.0 continuam. As runas novas de regiões por onde você já passou aparecem na aba Inscrições do Grimório.
+- O online precisa que todos tenham a 10.0.
+
+### Correções
+- Raio e outras magias de feixe não acendiam arcos rúnicos ao atravessar o vão, e a Levitação não acendia nenhum.
+
 ## 9.0
 
 ### Jogar com amigos
